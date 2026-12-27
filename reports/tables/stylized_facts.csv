@@ -1,0 +1,11 @@
+fact,value,interpretation
+acf_ret_lag1,-0.07400634487578203,Returns: almost no linear memory
+acf_abs_ret_lag1,0.25546676472692553,|r|: strong memory = volatility clustering
+acf_sq_ret_lag1,0.21039281471749915,r^2: memory at lag 1
+acf_sq_ret_lag22,0.1863936718087106,r^2: memory still present after a month
+corr_ret_t_vs_log_fwd_rv5,-0.1320612340498906,Leverage: negative = down days raise future variance
+corr_log_rv_w_vs_log_fwd_rv5,0.6417311911310994,Past week variance predicts next week variance
+corr_log_vix_vs_log_fwd_rv5,0.7642809815721484,Implied vol predicts realized variance
+autocorr1_sq_ret_2008on,0.21561442291538632,Day-to-day persistence of the r^2 proxy
+autocorr1_parkinson_2008on,0.6462862917723886,Same for Parkinson (higher = less noise)
+autocorr1_gk_overnight_2008on,0.5967604816792338,Same for Garman-Klass + overnight

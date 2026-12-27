@@ -1,0 +1,27 @@
+{
+  "decided_before_test_period": true,
+  "selected_garch_family": "GJR-GARCH",
+  "selection_metric": "mean QLIKE on validation 2015-2018",
+  "xgboost": {
+    "params": {
+      "max_depth": 2,
+      "min_child_weight": 20,
+      "n_estimators": 300
+    },
+    "smearing_factor": 1.3385693011818143,
+    "tuned_on": "2000-2014, purged expanding CV, 4 folds"
+  },
+  "hybrid": {
+    "params": {
+      "max_depth": 2,
+      "min_child_weight": 20,
+      "n_estimators": 300
+    },
+    "smearing_factor": 1.7650869765280581,
+    "garch_feature_from": "GJR-GARCH",
+    "tuned_on": "2003-2014, purged expanding CV, 4 folds"
+  },
+  "combo": "0.5 * GJR-GARCH + 0.5 * XGBoost (fixed weights)",
+  "refit_every_sessions": 21,
+  "last_refit_feature_importance": "xgboost_feature_importance.csv"
+}

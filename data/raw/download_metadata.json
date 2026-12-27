@@ -1,0 +1,20 @@
+{
+  "downloaded_at_utc": "2026-12-13T19:05:15+00:00",
+  "source": "Yahoo Finance via yfinance (auto_adjust=True)",
+  "files": {
+    "gspc_daily_raw.csv": {
+      "ticker": "^GSPC",
+      "rows": 6777,
+      "first_date": "2000-01-03",
+      "last_date": "2026-12-11",
+      "sha256": "7cd6eb87dbc1ade33acf273531758f68ddfe24a7c69639fda8b648089e9607d1"
+    },
+    "vix_daily_raw.csv": {
+      "ticker": "^VIX",
+      "rows": 6780,
+      "first_date": "2000-01-03",
+      "last_date": "2026-12-11",
+      "sha256": "bd870d6ebf95fac73bec7eb243611a19b01ef79e5db4bc5f919f428068433f39"
+    }
+  }
+}

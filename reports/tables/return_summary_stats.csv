@@ -1,0 +1,15 @@
+statistic,value
+n_obs,4778
+first_date,2000-01-04
+last_date,2018-12-31
+mean_pct,0.011382795145718745
+std_pct,1.207216502761039
+annualised_vol_pct,19.163967869512977
+skewness,-0.2157884893319818
+excess_kurtosis,8.506232285748737
+jarque_bera_stat,14441.952218336723
+jarque_bera_pvalue,0.0
+min_pct,-9.4695124884235
+min_date,2008-10-15
+max_pct,10.957196759533847
+max_date,2008-10-13

@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+
+# Duplicate of reports/linkedin/sp500_volatility_cards.pdf
+/sp500_volatility_cards.pdf
+
+# Yahoo Finance data is not redistributed; download_metadata.json records
+# what was used (dates, row counts, SHA-256) so a rerun can be verified.
+data/raw/*.csv
+data/processed/*.csv
+data/forecasts/*.csv

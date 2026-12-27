@@ -1,0 +1,21 @@
+feature,description
+ret_pct,Daily log return r_t in %
+abs_ret,|r_t| in %
+rv_d,HAR daily: r_t^2 (%^2)
+rv_w,HAR weekly: mean of r^2 over t-4..t
+rv_m,HAR monthly: mean of r^2 over t-21..t
+rv_neg_d,Negative semi-variance: r_t^2 if r_t < 0 else 0
+rv_neg_w,Mean negative semi-variance over t-4..t
+park_d,Parkinson high-low variance on day t
+park_w,Mean Parkinson variance over t-4..t
+park_m,Mean Parkinson variance over t-21..t
+log_rv_d,ln(rv_d + 1e-4)
+log_rv_w,ln(rv_w + 1e-4)
+log_rv_m,ln(rv_m + 1e-4)
+log_park_w,ln(park_w + 1e-4)
+log_park_m,ln(park_m + 1e-4)
+vix,"VIX close on day t (annualised implied vol, %)"
+log_vix,ln(VIX_t)
+vix_chg_1d,ln(VIX_t / VIX_{t-1})
+vix_daily_var,VIX_t^2 / 252: implied daily variance (%^2)
+vrp_proxy,vix_daily_var - rv_m: variance risk premium proxy
